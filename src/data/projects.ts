@@ -215,8 +215,8 @@
 //   return projects.find((project) => project.slug === slug);
 // }
 
-export type ProjectPreview = "energy" | "mobile" | "drive" | "iot" | "chatwave";
-export type ProjectLinkKind = "website" | "app-store" | "github" | "demo";
+export type ProjectPreview = "energy" | "mobile" | "drive" | "iot" | "chatwave" | "noor-al-fikr" | "cme" | "calibrix";
+export type ProjectLinkKind = "website" | "app-store" | "github" | "demo" ;
 
 export interface ProjectLink {
   label: string;

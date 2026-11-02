@@ -104,7 +104,7 @@
 //   );
 // }
 import { useEffect, useState } from "react";
-import { Apple,  Globe, Play } from "lucide-react";
+import { Apple,  Globe, Link } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import type { Project, ProjectLinkKind } from "../../data/projects";
 
@@ -112,7 +112,7 @@ const LINK_ICONS: Record<ProjectLinkKind, LucideIcon> = {
   website: Globe,
   "app-store": Apple,
   github: Globe,
-  demo: Play,
+  demo:  Link,
 };
 
 function hasPublicHttpsUrl(value: string | null): value is string {

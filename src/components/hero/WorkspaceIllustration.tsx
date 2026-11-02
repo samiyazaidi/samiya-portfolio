@@ -890,8 +890,8 @@ function EnvelopeFront({ open }: { open: boolean }) {
         fill="#6f4650"
         fontFamily={CURSIVE}
       >
-        a little note, just for you
-      </text>
+        a little note
+              </text>
 
       <text
         x={210}
@@ -2472,7 +2472,7 @@ useEffect(() => {
             anchor="middle"
             size={32}
             ink={hintInk}
-            text={curtainsOpen ? 'close the curtains and settle in' : 'open the curtains to let the daylight in'}
+            text={curtainsOpen ? 'close the curtains and settle in' : 'open the curtains to let the light in'}
           />
           {!drawerOpen && (
             <SceneCue x={950} y={736} anchor="middle" size={32} ink={hintInk} text="open for a little gift" />

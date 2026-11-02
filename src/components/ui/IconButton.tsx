@@ -7,7 +7,7 @@ export function IconButton({
     <button
       type="button"
       {...props}
-      className={`inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-accent/40 transition hover:bg-tertiary disabled:cursor-not-allowed disabled:opacity-35 ${className}`}
+      className={`inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-accent/40 transition  disabled:cursor-not-allowed disabled:opacity-35 ${className}`}
     />
   );
 }

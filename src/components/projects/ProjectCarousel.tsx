@@ -20,7 +20,7 @@ export function ProjectCarousel() {
             step(-1);
             robot({ state: "guide-carousel" });
           }}
-          className="size-8 border-border bg-surface text-dark-primary hover:bg-tertiary disabled:opacity-35"
+          className="size-8 border-border bg-surface text-text-on-dark hover:bg-tertiary hover:text-text-hover  disabled:opacity-35"
         >
           <ArrowLeft size={14} />
         </IconButton>
@@ -31,7 +31,7 @@ export function ProjectCarousel() {
             step(1);
             robot({ state: "guide-carousel" });
           }}
-          className="size-8 border-border bg-surface text-dark-primary hover:bg-tertiary disabled:opacity-35"
+          className="size-8 border-border bg-surface text-text-on-dark hover:bg-tertiary hover:text-text-hover  disabled:opacity-35"
         >
           <ArrowRight size={14} />
         </IconButton>

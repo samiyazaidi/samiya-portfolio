@@ -55,14 +55,14 @@
 // }
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { ChevronUp, Plus } from "lucide-react";
+import { ChevronUp,ChevronDown } from "lucide-react";
 import type { Project } from "../../data/projects";
 import { useReducedMotionPreference } from "../../hooks/useReducedMotionPreference";
 import { useRobot } from "../robot/RobotController";
 import { Chip } from "../ui/Chip";
 import { ProjectPreview } from "./ProjectPreview";
 
-/** Compact carousel card. The plus button expands copy downward in place. */
+/** Compact carousel card. The down button expands copy downward in place. */
 export function ProjectCard({ project }: { project: Project }) {
   const robot = useRobot();
   const reduced = useReducedMotionPreference();
@@ -115,7 +115,7 @@ export function ProjectCard({ project }: { project: Project }) {
             onFocus={(event) => robot({ state: "inspect", target: event.currentTarget })}
             className="-mt-1 flex size-7 shrink-0 items-center justify-center rounded-full border border-border/75 bg-secondary text-dark-primary shadow-sm transition hover:border-accent/50 hover:bg-accent/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent-strong"
           >
-            {expanded ? <ChevronUp size={15} aria-hidden="true" /> : <Plus size={15} aria-hidden="true" />}
+            {expanded ? <ChevronUp size={15} aria-hidden="true" /> : <ChevronDown size={15} aria-hidden="true" />}
           </button>
         </div>
 

@@ -27,7 +27,7 @@ export function SiteFooter() {
             {portfolio.name}<span>.</span>
           </a> */}
           <div>
-          <p className="text-xs font-medium text-on-dark-muted/90 sm:text-sm">
+          <p className="selection:none text-xs font-medium text-on-dark-muted/90 sm:text-sm">
             © {new Date().getFullYear()} {portfolio.name}. Thoughtfully built.
           </p>
           </div>

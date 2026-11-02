@@ -4,6 +4,7 @@ import emailjs from "@emailjs/browser";
 import {
   Mail,
   MessageSquareText,
+  Phone,
   Send,
   UserRound,
 } from "lucide-react";
@@ -43,10 +44,12 @@ export function ContactForm() {
 
     const from_name = String(formData.get("from_name") || "").trim();
     const from_email = String(formData.get("from_email") || "").trim();
+    const rawPhone = String(formData.get("phone") || "").trim();
+    const phone = `+${rawPhone.replace(/^\+/, "")}`;
     const subject = String(formData.get("subject") || "").trim();
     const message = String(formData.get("message") || "").trim();
 
-    if (!from_name || !from_email || !subject || message.length < 5) {
+    if (!from_name || !phone || !from_email || !subject || message.length < 5) {
       setStatus("error");
       setStatusMessage("Please complete all fields correctly.");
       return;
@@ -62,6 +65,7 @@ export function ContactForm() {
         {
           from_name,
           from_email,
+          phone,
           subject,
           message,
         },
@@ -138,7 +142,32 @@ export function ContactForm() {
             placeholder="Your email"
           />
         </label>
+      
       </div>
+
+         <label className="relative block">
+        <span className="sr-only">Your phone number</span>
+
+        <Phone
+          aria-hidden
+          size={14}
+          className="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-on-dark-muted"
+        />
+
+        <input
+          name="phone"
+          type="tel"
+          inputMode="tel"
+          autoComplete="tel"
+          required
+          minLength={7}
+          maxLength={25}
+          pattern="^\+?[0-9][0-9\s().-]{6,19}$"
+          title="Enter a valid phone number, including your country code."
+          className={`${fieldClass} pl-8`}
+          placeholder="Phone number (with country code)"
+        />
+      </label>
 
       <label className="relative block">
         <span className="sr-only">Subject</span>

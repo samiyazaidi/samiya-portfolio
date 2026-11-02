@@ -48,6 +48,9 @@
   --color-border: #E5C9C6;
   --color-on-accent: #FFFFFF;
 
+  /* hover */
+  --color-text-hover: #f0f0f0;
+
   /* Typography */
   --font-sans: "DM Sans Variable", sans-serif;
   --font-display: "Cormorant Garamond", Georgia, serif;
@@ -103,7 +106,7 @@
 
   /* Text selection */
   ::selection {
-    @apply bg-tertiary text-text-primary;
+    @apply bg-surface text-text-primary;
   }
 
   /* Respect reduced-motion preferences */

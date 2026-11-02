@@ -26,7 +26,7 @@ export function SkillsCarousel() {
           aria-label="Previous skills"
           disabled={edges.start}
           onClick={() => step(-1)}
-          className="size-7 border-border bg-surface text-dark-primary hover:bg-tertiary"
+          className="size-7 border-border bg-surface text-dark-primary hover:bg-tertiary hover:text-text-hover"
         >
           <ArrowLeft size={12} />
         </IconButton>
@@ -34,7 +34,7 @@ export function SkillsCarousel() {
           aria-label="Next skills"
           disabled={edges.end}
           onClick={() => step(1)}
-          className="size-7 border-border bg-surface text-dark-primary hover:bg-tertiary"
+          className="size-7 border-border bg-surface text-dark-primary hover:bg-tertiary hover:text-text-hover "
         >
           <ArrowRight size={12} />
         </IconButton>

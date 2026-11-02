@@ -23,7 +23,7 @@ export function SiteHeader() {
           {navigation.map((item) => (
             <a
               key={item.id}
-              className="rounded-sm text-[11px] text-text-tertiary transition hover:text-tertiary focus-visible:outline-accent-strong"
+              className="rounded-sm text-[11px] text-text-tertiary transition hover:text-text-hover focus-visible:outline-accent-strong"
               href={`#${item.id}`}
             >
               {item.label}

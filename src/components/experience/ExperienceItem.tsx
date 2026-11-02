@@ -12,9 +12,13 @@ export function ExperienceItem({ item }: { item: Experience }) {
           <h3 className="font-display text-[20px] leading-tight text-dark-primary">
             {item.company}
           </h3>
+          {item.location && (
+            <p className="mt-1 text-[11px] font-semibold text-text-primary">{item.location}</p>
+          )}
           {item.role && (
             <p className="mt-1 text-[11px] font-semibold text-text-primary">{item.role}</p>
           )}
+          
           {item.dates && (
             <p className="mt-1 text-[9px] text-text-secondary">{item.dates}</p>
           )}

@@ -11,6 +11,6 @@ export const links = {
     { id: "github", label: "GitHub", value: "", href: "https://github.com/samiyazaidi" },
     { id: "linkedin", label: "LinkedIn", value: "", href: "https://www.linkedin.com/in/samiyazaidi116" },
     { id: "email", label: "Email", value: "samiya20n@gmail.com", href: "mailto:samiya20n@gmail.com" },
-    { id: "phone", label: "Phone", value: "8791630128", href: "tel:8791630128" },
+    { id: "phone", label: "Phone", value: "+91 8791630128", href: "tel:8791630128" },
   ] satisfies ProfessionalLink[],
 };

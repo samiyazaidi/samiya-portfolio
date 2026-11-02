@@ -1,4 +1,4 @@
-import { GraduationCap } from "lucide-react";
+import { GraduationCap, MapPin } from "lucide-react";
 import { experience } from "../../data/experience";
 import { education } from "../../data/education";
 import { ContactForm } from "../contact/ContactForm";
@@ -27,6 +27,12 @@ export function JourneySection() {
                 <span aria-hidden className="absolute left-0 top-1 flex size-[15px] items-center justify-center rounded-full border-[3px] border-dark-primary bg-primary ring-[4px] ring-tertiary" />
                 {item.dates && <p className="text-[10px] font-medium tracking-wide text-accent-strong">{item.dates}</p>}
                 <h3 className="mt-0.5 font-sans text-[12px] font-semibold leading-snug text-text-primary">{item.company}</h3>
+                {item.location && (
+                <p className="mt-1 flex items-center gap-1 text-[10px] text-text-secondary">
+                  <MapPin size={11} strokeWidth={1.8} className="shrink-0 text-accent-strong" />
+                  {item.location}
+                </p>
+              )}
                 <p className="mt-0.5 text-[10px] text-text-secondary">{item.role}</p>
                 {item.description && <p className="mt-1.5 max-w-sm text-[10px] leading-[1.6] text-text-secondary">{item.description}</p>}
               </article>

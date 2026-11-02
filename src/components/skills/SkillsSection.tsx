@@ -10,9 +10,9 @@ export function SkillsSection() {
               <span className="h-px w-6 bg-accent" />
               Tech stack & tools
             </p>
-            <h2 className="font-display text-2xl leading-tight text-text-primary sm:text-3xl">
+            {/* <h2 className="font-display text-2xl leading-tight text-text-primary sm:text-3xl">
               Technologies I <em className="font-normal text-dark-primary">work with.</em>
-            </h2>
+            </h2> */}
           </div>
         </div>
         <SkillsCarousel />
