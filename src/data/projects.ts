@@ -279,6 +279,7 @@ const AZ_ENERGY_URL = "https://azenergystudio.com/";
 const MANTIS_APP_URL = "https://apps.apple.com/iq/app/mantis-gents-salon/id6761405280";
 const DRIVE_HUB_URL = "https://thedrivehub.com/";
 const DRIVE_HUB_APP_URL = "https://apps.apple.com/iq/iphone/search?term=thedrivehub";
+const DASHBOARD_URL ="http://dashboard.enggenv.com/CustomDash/"
 const NOOR_AL_FIKR_URL = "https://nooralfikr.com/";
 const CME_URL = "https://cme.qa/";
 const CALIBRIX_URL =
@@ -425,7 +426,7 @@ export const projects: Project[] = [
     role: "Main reseller dashboard development, related frontend variants, and delivery workflow.",
     overview:
   "A connected-device monitoring ecosystem designed to make IoT data accessible, organized and actionable. It combines live environmental monitoring, historical data visualization, report exports, reseller-specific dashboard customization and centralized administration into a flexible platform.",
-    links: [{ label: "Dashboard website (link not public yet)", kind: "website", href: null }],
+    links: [{ label: "Dashboard website", kind: "website", href: DASHBOARD_URL }],
     screenshots: [],
     sections: [
   {
