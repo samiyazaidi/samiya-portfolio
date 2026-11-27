@@ -279,7 +279,7 @@ const AZ_ENERGY_URL = "https://azenergystudio.com/";
 const MANTIS_APP_URL = "https://apps.apple.com/iq/app/mantis-gents-salon/id6761405280";
 const DRIVE_HUB_URL = "https://thedrivehub.com/";
 const DRIVE_HUB_APP_URL = "https://apps.apple.com/iq/iphone/search?term=thedrivehub";
-const DASHBOARD_URL ="http://dashboard.enggenv.com/CustomDash/"
+const DASHBOARD_URL ="http://dashboard.enggenv.com/CustomDash/";
 const NOOR_AL_FIKR_URL = "https://nooralfikr.com/";
 const CME_URL = "https://cme.qa/";
 const CALIBRIX_URL =
